@@ -40,6 +40,9 @@ const navItems = [
   ['Contact', '#contact'],
 ]
 
+const contactEmail = 'guevarrajhonpaulo2@gmail.com'
+const contactMailto = `mailto:${contactEmail}?subject=Portfolio%20inquiry&body=Hi%20Jhon%20Paulo%2C%0A%0AI%27d%20like%20to%20get%20in%20touch%20about...`
+
 function ArrowUpRight() {
   return <span aria-hidden="true" className="arrow">↗</span>
 }
@@ -220,7 +223,7 @@ function App() {
                 <p className="hero-intro">Web developer building practical digital experiences, thoughtful interfaces, and useful digital products.</p>
                 <div className="hero-actions">
                   <a className="button button-dark" href="#work">Explore selected work <ArrowUpRight /></a>
-                  <a className="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+                  <a className="text-link" href={contactMailto} aria-label={`Send an email to ${contactEmail}`}>Get in touch <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
             </div>
@@ -246,7 +249,7 @@ function App() {
             <div className="intro-aside">
               <p>I'm a Bachelor of Science in Information Technology student majoring in Network Technology at Batangas State University – ARASOF Nasugbu. I enjoy turning ideas into practical digital experiences, exploring modern web technologies, and building useful products with thoughtful design and reliable engineering.</p>
               <p>My interests span frontend development, backend systems, databases, and the details that make software dependable and easy to use.</p>
-              <a className="text-link" href="#contact">A conversation starts here <span aria-hidden="true">↗</span></a>
+              <a className="text-link" href={contactMailto} aria-label={`Email ${contactEmail}`}>A conversation starts here <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </section>
@@ -283,7 +286,7 @@ function App() {
 
         <section className="contact-section section-shell" id="contact" aria-labelledby="contact-title">
           <div className="section-label" data-reveal><span>04 / CONTACT</span><span>OPEN TO GOOD QUESTIONS</span></div>
-           <div className="contact-main" data-reveal><p className="eyebrow">OPEN TO COLLABORATION & PROJECTS</p><h2 id="contact-title">Let's build<br /><em>something useful.</em></h2><a className="contact-link" href="mailto:guevarrajhonpaulo2@gmail.com">guevarrajhonpaulo2@gmail.com <ArrowUpRight /></a><p className="contact-hint">Tuy, Batangas, Philippines</p></div>
+           <div className="contact-main" data-reveal><p className="eyebrow">OPEN TO COLLABORATION & PROJECTS</p><h2 id="contact-title">Let's build<br /><em>something useful.</em></h2><a className="contact-link" href={contactMailto} aria-label={`Send an email to ${contactEmail}`}>{contactEmail} <ArrowUpRight /></a><p className="contact-hint">Tuy, Batangas, Philippines</p></div>
            <div className="social-row" data-reveal><span>ELSEWHERE</span><div><span className="language-note">LANGUAGES · ENGLISH / FILIPINO</span></div></div>
         </section>
       </main>
